@@ -125,6 +125,8 @@
             border-radius: 8px;
             line-height: 1.5;
             font-size: 15px;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
         }
 
         .message.bot .message-bubble {
@@ -154,7 +156,10 @@
             cursor: pointer;
             font-size: 14px;
             transition: all 0.2s ease;
-            white-space: nowrap;
+            word-wrap: break-word;
+            overflow-wrap: break-word;
+            text-align: right;
+            max-width: 100%;
         }
 
         .quick-reply-btn:hover {
@@ -440,7 +445,7 @@
                 }
             } else if (type === 'question') {
                 // User clicked a question - show bot response
-                const answer = `Thank you for your question about "${message}". This is a placeholder response. The actual answer would be displayed here.`;
+                const answer = `Thank you for your question about "${message}". This is a placeholder response. The actual answer would be displayed here. Refresh to return to the menu.`;
 
                 setTimeout(() => {
                     addBotMessage(answer);
