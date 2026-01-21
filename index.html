@@ -252,7 +252,7 @@
             </div>
             <div class="message-content">
                 <div class="message-bubble">
-                    Hello, I'm Yasha, Yamaha's digital assistant. I can assist with any queries or concerns regarding the My Yamaha Motor App.<br><br>How may I help you?
+                    Hello, I'm Yasha, Yamaha's digital assistant. I can help with questions and concerns about the My Yamaha Motor App.<br><br>You may type your question or choose from the topics below to get started.
                 </div>
             </div>
         </div>
@@ -438,7 +438,7 @@
 
                 if (questions) {
                     setTimeout(() => {
-                        addBotMessage(`Here are some questions about ${message}:`);
+                        addBotMessage(`Here are some common questions related to ${message}.<br><br>You may also type your question if it's not listed below.`);
 
                         setTimeout(() => {
                             showQuickReplies(questions, 'question');
